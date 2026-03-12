@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Ashok/Training/FSD/projects/ecom/react-ecom-backend\" && npm start)",
+      "Bash(cd \"C:/Ashok/Training/FSD/projects/ecom/react-ecom\" && npm run dev)",
+      "Bash(cd \"C:\\\\Ashok\\\\Training\\\\FSD\\\\projects\\\\ecom_AI\\\\react-ecom-backend\" && npm start)",
+      "Bash(cd \"C:\\\\Ashok\\\\Training\\\\FSD\\\\projects\\\\ecom_AI\\\\react-ecom\" && npm run dev)"
+    ]
+  }
+}
